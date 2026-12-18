@@ -1,0 +1,13 @@
+.git/
+.claude/
+.env
+.env.*
+data/
+node_modules/
+dist/
+.dsh-home/
+*.log
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+ghost-design-system.html
